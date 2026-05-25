@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nexa Studio — Jasa Desain Digital Premium. UI/UX, Branding, Web Design, dan lebih banyak lagi untuk bisnis Anda.">
+  <title>Warung Koenih — Digital Design Agency</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#" class="nav-logo">
+    <div class="nav-logo-dot"></div>
+    Warung Koenih
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#services">Layanan</a></li>
+    <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#testimonials">Testimoni</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#contact" class="nav-cta">Mulai Project</a></li>
+  </ul>
+  <div class="nav-mobile-btn" id="mobileBtn" onclick="toggleNav()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-grid-bg"></div>
+  <div class="hero-glow-1"></div>
+  <div class="hero-glow-2"></div>
+
+  <!-- Floating cards -->
+  <div class="float-card float-card-1">
+    <div class="float-icon icon-blue">✦</div>
+    <div>
+      <div style="color: var(--text); font-weight: 500; font-size: 0.82rem;">Tugas Sekolah</div>
+      <div style="color: var(--text3); font-size: 0.7rem;">Cepat & Tepat</div>
+    </div>
+  </div>
+  <div class="float-card float-card-2">
+    <div class="float-icon icon-cyan">◈</div>
+    <div>
+      <div style="color: var(--text); font-weight: 500; font-size: 0.82rem;">Media Sosial</div>
+      <div style="color: var(--text3); font-size: 0.7rem;">Trending Topic</div>
+    </div>
+  </div>
+
+  <div style="position: relative; z-index: 1;">
+    <div class="hero-badge">
+      <div class="hero-badge-dot"></div>
+      Warung Jasa Digital Premium — Indonesia
+    </div>
+    <h1 class="hero-title">
+      Kami Merancang<br>
+      <span>Visual yang Berbicara</span><br>
+      untuk Pekerjaan Anda
+    </h1>
+    <p class="hero-sub">
+      Tugas Sekolah, Desain Poster, bahkan Editing Video — kami hadir untuk mengangkat identitas digital bisnis Anda ke level berikutnya.
+    </p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn-primary">
+        ✦ &nbsp;Mulai Project Sekarang
+      </a>
+      <a href="#portfolio" class="btn-secondary">
+        Lihat Portfolio →
+      </a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <span class="stat-num">200+</span>
+        <div class="stat-label">Project Selesai</div>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">98%</span>
+        <div class="stat-label">Klien Puas</div>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">5 Thn</span>
+        <div class="stat-label">Pengalaman</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="section-wrap">
+    <div class="services-header reveal">
+      <div class="section-label">Layanan Kami</div>
+      <h2 class="section-title">Solusi Desain<br>untuk Setiap Kebutuhan</h2>
+      <p class="section-sub" style="margin: 0 auto;">Dari identitas brand hingga pengalaman digital yang memukau — kami tangani semuanya dengan standar premium.</p>
+    </div>
+    <div class="services-grid reveal">
+      <div class="service-card">
+        <div class="service-icon icon-blue">◈</div>
+        <div class="service-name">Instagram Feed Design</div>
+        <p class="service-desc">Ditentukan oleh kebebasan customer dengan premium dan elegan</p>
+        <span class="service-tag">Design Graphic · Media Sosial</span>
+      </div>
+      <div class="service-card">
+        <div class="service-icon icon-purple">❋</div>
+        <div class="service-name">Short Video Editing</div>
+        <p class="service-desc">Siap-siap untuk mendadak terkenal di platform video pendek.</p>
+        <span class="service-tag">Video Editing · Media Sosial</span>
+      </div>
+      <div class="service-card">
+        <div class="service-icon icon-cyan">◯</div>
+        <div class="service-name">Makalah</div>
+        <p class="service-desc">Pembuatan makalah berkualitas tinggi, disertai dengan data yang valid dan berkualitas.</p>
+        <span class="service-tag">Writing · Sekolah</span>
+      </div>
+      <div class="service-card">
+        <div class="service-icon icon-pink">✦</div>
+        <div class="service-name">Tugas Killer</div>
+        <p class="service-desc">Memberikan jawaban beserta penjelasan berkualitas mengenai tugas sekolah anda.</p>
+        <span class="service-tag">Answering · Sekolah</span>
+      </div>
+      <div class="service-card">
+        <div class="service-icon icon-amber">▲</div>
+        <div class="service-name">CV ATS</div>
+        <p class="service-desc">CV yang dioptimalkan untuk sistem ATS (Applicant Tracking Systems), meningkatkan peluang Anda mendapatkan interview.</p>
+        <span class="service-tag">Writing · Komersial</span>
+      </div>
+      <div class="service-card">
+        <div class="service-icon icon-green">◇</div>
+        <div class="service-name">Print Design</div>
+        <p class="service-desc">Brosur, poster, kartu nama, packaging, dan material cetak lainnya dengan kualitas premium siap produksi.</p>
+        <span class="service-tag">Designing · Komersial</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio">
+  <div class="section-wrap">
+    <div class="portfolio-header reveal">
+      <div>
+        <div class="section-label">Karya Kami</div>
+        <h2 class="section-title">Portfolio<br>Terpilih</h2>
+      </div>
+      <p class="section-sub" style="max-width: 340px; text-align: right;">Setiap project adalah cerminan dedikasi kami terhadap kualitas dan estetika.</p>
+    </div>
+
+    <div class="portfolio-grid reveal">
+      <!-- Item 1 -->
+      <div class="port-item">
+        <div class="port-visual">
+          <div class="port-glow" style="background: radial-gradient(circle, rgba(59,130,246,0.4), transparent); top: -50px; left: 50%; transform: translateX(-50%);"></div>
+          <div class="port-mockup">
+            <div class="mock-bar full bar-blue" style="height: 8px; border-radius: 4px;"></div>
+            <div class="mock-bar short bar-gray" style="margin-top: 6px;"></div>
+            <div class="mock-bar med bar-gray"></div>
+            <div class="mock-grid">
+              <div class="mock-block" style="background: linear-gradient(135deg, rgba(59,130,246,0.3), rgba(99,102,241,0.2)); border-radius: 6px;"></div>
+              <div class="mock-block" style="background: rgba(255,255,255,0.05); border-radius: 6px;"></div>
+              <div class="mock-block" style="background: rgba(255,255,255,0.05); border-radius: 6px;"></div>
+              <div class="mock-block" style="background: linear-gradient(135deg, rgba(6,182,212,0.25), rgba(59,130,246,0.15)); border-radius: 6px;"></div>
+            </div>
+            <div class="mock-bar full bar-gray" style="margin-top: 8px; height: 4px;"></div>
+          </div>
+        </div>
+        <div class="port-info">
+          <div>
+            <div class="port-title">Video Editing</div>
+            <div class="port-type">Video Production · Marketing</div>
+          </div>
+          <div class="port-arrow">→</div>
+        </div>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="port-item">
+        <div class="port-visual">
+          <div class="port-glow" style="background: radial-gradient(circle, rgba(16,185,129,0.35), transparent); top: 0; right: 0;"></div>
+          <div class="port-mockup" style="width: 75%;">
+            <div style="display: flex; gap: 6px; margin-bottom: 10px;">
+              <div style="width: 8px; height: 8px; border-radius: 50%; background: rgba(16,185,129,0.6);"></div>
+              <div style="width: 8px; height: 8px; border-radius: 50%; background: rgba(255,255,255,0.1);"></div>
+              <div style="width: 8px; height: 8px; border-radius: 50%; background: rgba(255,255,255,0.1);"></div>
+            </div>
+            <div style="height: 50px; border-radius: 8px; background: linear-gradient(135deg, rgba(16,185,129,0.25), rgba(6,182,212,0.15)); margin-bottom: 8px; display: flex; align-items: center; justify-content: center;">
+              <div style="font-family: 'Syne', sans-serif; font-size: 0.75rem; color: rgba(16,185,129,0.8); font-weight: 700; letter-spacing: 2px;">BRAND</div>
+            </div>
+            <div class="mock-bar full bar-gray" style="height: 3px;"></div>
+            <div class="mock-bar med bar-gray" style="height: 3px; margin-top: 4px;"></div>
+          </div>
+        </div>
+        <div class="port-info">
+          <div>
+            <div class="port-title">Instagram Feed Design</div>
+            <div class="port-type">Instagram · Designing</div>
+          </div>
+          <div class="port-arrow">→</div>
+        </div>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="port-item">
+        <div class="port-visual">
+          <div class="port-glow" style="background: radial-gradient(circle, rgba(236,72,153,0.35), transparent); bottom: 0; right: 0;"></div>
+          <div class="port-mockup" style="width: 65%;">
+            <div style="height: 28px; border-radius: 20px; background: linear-gradient(135deg, rgba(236,72,153,0.4), rgba(139,92,246,0.3)); margin-bottom: 8px;"></div>
+            <div class="mock-bar full bar-gray" style="height: 3px;"></div>
+            <div class="mock-bar short bar-gray" style="height: 3px; margin-top: 4px;"></div>
+            <div style="margin-top: 10px; height: 40px; border-radius: 6px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.06);"></div>
+          </div>
+        </div>
+        <div class="port-info">
+          <div>
+            <div class="port-title">Tugas Sekolah</div>
+            <div class="port-type">Answering · School</div>
+          </div>
+          <div class="port-arrow">→</div>
+        </div>
+      </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="section-wrap">
+    <div style="text-align: center; margin-bottom: 0;" class="reveal">
+      <div class="section-label">Testimoni</div>
+      <h2 class="section-title">Kata Klien Kami</h2>
+      <p class="section-sub" style="margin: 0 auto;">Kepuasan klien adalah standar kami, bukan tujuan akhir.</p>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card reveal reveal-delay-1">
+        <div class="testi-quote">"</div>
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">Hasil kerja tim Nexa Studio jauh melampaui ekspektasi kami. Brand identity yang mereka buat sangat kuat dan memorable. Klien kami langsung mengenali brand kami setelah rebrand.</p>
+        <div class="testi-author">
+          <div class="testi-avatar av1">RH</div>
+          <div>
+            <div class="testi-name">Rizky Handoko</div>
+            <div class="testi-role">CEO · Harvestify Indonesia</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal reveal-delay-2">
+        <div class="testi-quote">"</div>
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">Dashboard UI yang mereka rancang untuk aplikasi kami sangat intuitif. User engagement naik 40% setelah redesign. Proses komunikasinya juga sangat profesional dan responsif.</p>
+        <div class="testi-author">
+          <div class="testi-avatar av2">SA</div>
+          <div>
+            <div class="testi-name">Sinta Aurelia</div>
+            <div class="testi-role">Product Manager · Finku App</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal reveal-delay-3">
+        <div class="testi-quote">"</div>
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">Landing page yang mereka buat sangat premium dan conversion rate kami naik signifikan. Mereka benar-benar paham desain yang bukan hanya cantik, tapi juga efektif secara bisnis.</p>
+        <div class="testi-author">
+          <div class="testi-avatar av3">DM</div>
+          <div>
+            <div class="testi-name">Dian Maharani</div>
+            <div class="testi-role">Founder · Lustre Beauty Co.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="section-wrap">
+    <div style="text-align: center;" class="reveal">
+      <div class="section-label">Pertanyaan Umum</div>
+      <h2 class="section-title">FAQ</h2>
+      <p class="section-sub" style="margin: 0 auto;">Temukan jawaban untuk pertanyaan yang sering diajukan.</p>
+    </div>
+    <div class="faq-grid reveal">
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Berapa lama waktu pengerjaan project?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">Tergantung kompleksitas project. Logo & brand identity biasanya 5–10 hari kerja, UI/UX design 2–4 minggu, web design 1–3 minggu. Timeline detail akan didiskusikan saat konsultasi awal.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Bagaimana sistem pembayarannya?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">Kami menggunakan sistem DP 50% di awal untuk memulai pengerjaan, dan pelunasan 50% setelah project final disetujui. Pembayaran via transfer bank atau dompet digital.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Berapa banyak revisi yang tersedia?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">Setiap paket sudah mencakup 3 kali revisi mayor. Revisi tambahan dapat diajukan dengan biaya terpisah sesuai scope perubahan. Kami berkomitmen memastikan Anda puas dengan hasilnya.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Format file apa yang akan saya terima?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">Untuk branding: SVG, AI, EPS, PNG, PDF. Untuk UI/UX: file Figma lengkap dengan komponen. Untuk web: source code HTML/CSS/JS atau file desain siap handoff ke developer.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Apakah bisa konsultasi sebelum order?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">Tentu! Kami menyediakan sesi konsultasi gratis 30 menit via WhatsApp atau video call. Silakan isi form pemesanan dan centang opsi "Konsultasi Dulu" untuk menjadwalkannya.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT / ORDER FORM -->
+<section id="contact">
+  <div class="contact-wrap">
+    <div class="contact-layout">
+      <!-- Info -->
+      <div class="reveal">
+        <div class="section-label">Hubungi Kami</div>
+        <h2 class="section-title">Mari Mulai<br>Project Anda</h2>
+        <p class="section-sub">Isi form pemesanan dengan detail kebutuhan Anda. Tim kami akan menghubungi dalam 1×24 jam.</p>
+        <div class="contact-detail">
+          <div class="contact-item">
+            <div class="contact-item-icon">✉</div>
+            <div>hello@nexastudio.id</div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">◎</div>
+            <div>+62 812 3456 7890</div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">◈</div>
+            <div>Jakarta · Remote Indonesia-wide</div>
+          </div>
+        </div>
+
+        <!-- Trust badges -->
+        <div style="margin-top: 2.5rem; padding: 1.5rem; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg);">
+          <div style="font-size: 0.75rem; color: var(--text3); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 1rem; font-weight: 500;">Dipercaya oleh</div>
+          <div style="display: flex; gap: 1.5rem; flex-wrap: wrap; align-items: center;">
+            <div style="font-family: 'Syne', sans-serif; font-size: 0.85rem; color: var(--text3); font-weight: 600; letter-spacing: 1px; opacity: 0.5;">STARTUP A</div>
+            <div style="font-family: 'Syne', sans-serif; font-size: 0.85rem; color: var(--text3); font-weight: 600; letter-spacing: 1px; opacity: 0.5;">BRAND CO.</div>
+            <div style="font-family: 'Syne', sans-serif; font-size: 0.85rem; color: var(--text3); font-weight: 600; letter-spacing: 1px; opacity: 0.5;">TECH ID</div>
+            <div style="font-family: 'Syne', sans-serif; font-size: 0.85rem; color: var(--text3); font-weight: 600; letter-spacing: 1px; opacity: 0.5;">VENTURES</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FORM -->
+      <div class="reveal reveal-delay-1">
+        <div class="form-container" id="formContainer">
+
+          <!-- Progress bar -->
+          <div class="form-progress" id="formProgress">
+            <div class="step-dot active" id="dot-1">1</div>
+            <div class="step-line"><div class="step-line-fill" id="line-1"></div></div>
+            <div class="step-dot" id="dot-2">2</div>
+            <div class="step-line"><div class="step-line-fill" id="line-2"></div></div>
+            <div class="step-dot" id="dot-3">3</div>
+            <div class="step-line"><div class="step-line-fill" id="line-3"></div></div>
+            <div class="step-dot" id="dot-4">4</div>
+          </div>
+
+          <!-- Step labels -->
+          <div class="step-labels" style="justify-content: space-between; padding: 0 0 0.25rem;">
+            <span class="step-label-item active" id="label-1" style="flex: 0 0 36px; text-align: center;">Kontak</span>
+            <span class="step-label-item" id="label-2" style="flex: 1; text-align: center;">Layanan</span>
+            <span class="step-label-item" id="label-3" style="flex: 1; text-align: center;">Detail</span>
+            <span class="step-label-item" id="label-4" style="flex: 0 0 36px; text-align: center;">Budget</span>
+          </div>
+
+          <!-- ═══ STEP 1: Identitas ═══ -->
+          <div class="form-step active" id="step-1">
+            <h3 class="form-step-title">Informasi Kontak</h3>
+            <p class="form-step-sub">Siapa yang akan kami ajak bekerja sama?</p>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">Nama Lengkap *</label>
+                <input class="form-input" id="f-name" type="text" placeholder="John Doe">
+                <div class="form-error-msg" id="err-name">Nama wajib diisi</div>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Nama Brand / Usaha *</label>
+                <input class="form-input" id="f-brand" type="text" placeholder="Nama bisnis Anda">
+                <div class="form-error-msg" id="err-brand">Nama brand wajib diisi</div>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">Email *</label>
+                <input class="form-input" id="f-email" type="email" placeholder="email@domain.com">
+                <div class="form-error-msg" id="err-email">Email tidak valid</div>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Nomor WhatsApp *</label>
+                <input class="form-input" id="f-wa" type="tel" placeholder="08xxxxxxxxxx">
+                <div class="form-error-msg" id="err-wa">Nomor WhatsApp wajib diisi</div>
+              </div>
+            </div>
+
+            <div class="form-nav">
+              <button class="btn-prev" disabled>← Kembali</button>
+              <span class="form-step-counter">Langkah <span>1</span> dari 4</span>
+              <button class="btn-next" onclick="nextStep(1)">Lanjutkan →</button>
+            </div>
+          </div>
+
+          <!-- ═══ STEP 2: Layanan ═══ -->
+          <div class="form-step" id="step-2">
+            <h3 class="form-step-title">Pilih Layanan</h3>
+            <p class="form-step-sub">Layanan apa yang Anda butuhkan? Boleh pilih lebih dari satu.</p>
+
+            <label class="form-label">Jenis Layanan *</label>
+            <div class="service-chips" id="serviceChips">
+              <div class="service-chip" onclick="toggleChip(this)" data-val="ui-ux">
+                <span class="chip-check">✓</span> UI/UX Design
+              </div>
+              <div class="service-chip" onclick="toggleChip(this)" data-val="branding">
+                <span class="chip-check">✓</span> Brand Identity
+              </div>
+              <div class="service-chip" onclick="toggleChip(this)" data-val="web">
+                <span class="chip-check">✓</span> Web Design
+              </div>
+              <div class="service-chip" onclick="toggleChip(this)" data-val="socmed">
+                <span class="chip-check">✓</span> Social Media Kit
+              </div>
+              <div class="service-chip" onclick="toggleChip(this)" data-val="motion">
+                <span class="chip-check">✓</span> Motion Graphic
+              </div>
+              <div class="service-chip" onclick="toggleChip(this)" data-val="print">
+                <span class="chip-check">✓</span> Print Design
+              </div>
+              <div class="service-chip" onclick="toggleChip(this)" data-val="other">
+                <span class="chip-check">✓</span> Lainnya
+              </div>
+            </div>
+            <div class="form-error-msg" id="err-service">Pilih minimal satu layanan</div>
+
+            <div class="form-group" style="margin-top: 1.5rem;">
+              <label class="form-label">Preferensi Style Desain</label>
+              <div class="style-grid" id="styleGrid">
+                <div class="style-option" onclick="selectStyle(this)" data-val="minimalis">
+                  <span class="style-emoji">◻</span>
+                  <div class="style-name">Minimalis</div>
+                </div>
+                <div class="style-option" onclick="selectStyle(this)" data-val="bold">
+                  <span class="style-emoji">◼</span>
+                  <div class="style-name">Bold & Kuat</div>
+                </div>
+                <div class="style-option" onclick="selectStyle(this)" data-val="futuristic">
+                  <span class="style-emoji">◈</span>
+                  <div class="style-name">Futuristik</div>
+                </div>
+                <div class="style-option" onclick="selectStyle(this)" data-val="elegant">
+                  <span class="style-emoji">✦</span>
+                  <div class="style-name">Elegan</div>
+                </div>
+                <div class="style-option" onclick="selectStyle(this)" data-val="playful">
+                  <span class="style-emoji">❋</span>
+                  <div class="style-name">Playful</div>
+                </div>
+                <div class="style-option" onclick="selectStyle(this)" data-val="corporate">
+                  <span class="style-emoji">◇</span>
+                  <div class="style-name">Korporat</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-nav">
+              <button class="btn-prev" onclick="prevStep(2)">← Kembali</button>
+              <span class="form-step-counter">Langkah <span>2</span> dari 4</span>
+              <button class="btn-next" onclick="nextStep(2)">Lanjutkan →</button>
+            </div>
+          </div>
+
+          <!-- ═══ STEP 3: Detail Project ═══ -->
+          <div class="form-step" id="step-3">
+            <h3 class="form-step-title">Detail Project</h3>
+            <p class="form-step-sub">Ceritakan kebutuhan project Anda lebih lengkap.</p>
+
+            <div class="form-group">
+              <label class="form-label">Deskripsi Project *</label>
+              <textarea class="form-textarea" id="f-desc" placeholder="Ceritakan tentang bisnis Anda, tujuan project, target audience, dan hal penting lainnya..."></textarea>
+              <div class="form-error-msg" id="err-desc">Deskripsi project wajib diisi</div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">Deadline Project</label>
+                <input class="form-input" id="f-deadline" type="date">
+              </div>
+              <div class="form-group">
+                <label class="form-label">Referensi Brand/Website</label>
+                <input class="form-input" id="f-ref" type="text" placeholder="https://...">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Upload Referensi Gambar/File</label>
+              <div class="upload-area" id="uploadArea" ondragover="dragOver(event)" ondragleave="dragLeave(event)" ondrop="dropFile(event)">
+                <input type="file" id="fileInput" multiple accept="image/*,.pdf,.ai,.psd,.sketch,.fig" onchange="handleFiles(event)">
+                <span class="upload-icon">⬆</span>
+                <div class="upload-text"><strong>Klik untuk upload</strong> atau drag & drop file</div>
+                <div class="upload-hint">PNG, JPG, PDF, AI, PSD — Maks. 10MB per file</div>
+              </div>
+              <div class="uploaded-files" id="uploadedFiles"></div>
+            </div>
+
+            <div class="form-nav">
+              <button class="btn-prev" onclick="prevStep(3)">← Kembali</button>
+              <span class="form-step-counter">Langkah <span>3</span> dari 4</span>
+              <button class="btn-next" onclick="nextStep(3)">Lanjutkan →</button>
+            </div>
+          </div>
+
+          <!-- ═══ STEP 4: Budget ═══ -->
+          <div class="form-step" id="step-4">
+            <h3 class="form-step-title">Anggaran & Konfirmasi</h3>
+            <p class="form-step-sub">Sesuaikan budget dan review detail project Anda.</p>
+
+            <div class="form-group">
+              <label class="form-label">Estimasi Budget Project</label>
+              <div class="budget-display" id="budgetDisplay">Rp 5.000.000</div>
+              <input type="range" class="budget-slider" id="budgetSlider" min="1" max="20" value="5" step="1" oninput="updateBudget(this.value)">
+              <div class="budget-labels">
+                <span>Rp 1 Jt</span>
+                <span>Rp 5 Jt</span>
+                <span>Rp 10 Jt</span>
+                <span>Rp 20 Jt+</span>
+              </div>
+            </div>
+
+            <!-- Summary -->
+            <div style="background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.25rem; margin: 1.5rem 0; font-size: 0.85rem;">
+              <div style="font-family: var(--font-head); font-size: 0.8rem; color: var(--text3); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 1rem;">Ringkasan</div>
+              <div style="display: flex; flex-direction: column; gap: 0.6rem;">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                  <span style="color: var(--text3);">Klien</span>
+                  <span style="color: var(--text);" id="sum-name">—</span>
+                </div>
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                  <span style="color: var(--text3);">Brand</span>
+                  <span style="color: var(--text);" id="sum-brand">—</span>
+                </div>
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                  <span style="color: var(--text3);">Layanan</span>
+                  <span style="color: var(--text); text-align: right; max-width: 200px;" id="sum-service">—</span>
+                </div>
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                  <span style="color: var(--text3);">Style</span>
+                  <span style="color: var(--text);" id="sum-style">—</span>
+                </div>
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                  <span style="color: var(--text3);">Budget</span>
+                  <span style="color: var(--accent); font-weight: 500;" id="sum-budget">Rp 5.000.000</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Catatan Tambahan</label>
+              <input class="form-input" id="f-notes" type="text" placeholder="Hal lain yang ingin Anda sampaikan...">
+            </div>
+
+            <div class="form-nav">
+              <button class="btn-prev" onclick="prevStep(4)">← Kembali</button>
+              <span class="form-step-counter">Langkah <span>4</span> dari 4</span>
+              <button class="btn-next" onclick="submitForm()" style="background: linear-gradient(135deg, #10b981, #06b6d4); box-shadow: 0 0 24px rgba(16,185,129,0.3);">
+                ✦ Kirim Sekarang
+              </button>
+            </div>
+          </div>
+
+          <!-- SUCCESS -->
+          <div class="form-success" id="formSuccess">
+            <div class="success-icon">✓</div>
+            <h3 class="success-title">Project Terkirim!</h3>
+            <p class="success-msg">Terima kasih! Tim kami akan menghubungi Anda via WhatsApp atau email dalam 1×24 jam untuk membahas detail project.</p>
+            <a href="#" class="btn-primary" onclick="resetForm(event)" style="display: inline-flex;">
+              + Kirim Project Baru
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <a href="#" class="nav-logo" style="margin-bottom: 0.5rem; display: inline-flex;">
+        <div class="nav-logo-dot"></div>
+        Nexa Studio
+      </a>
+      <p>Studio desain digital premium yang menghadirkan visual berkualitas tinggi untuk bisnis modern Indonesia.</p>
+      <div class="footer-socials">
+        <a href="#" class="social-btn">in</a>
+        <a href="#" class="social-btn">ig</a>
+        <a href="#" class="social-btn">tw</a>
+        <a href="#" class="social-btn">be</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Layanan</h4>
+      <ul>
+        <li><a href="#services">UI/UX Design</a></li>
+        <li><a href="#services">Brand Identity</a></li>
+        <li><a href="#services">Web Design</a></li>
+        <li><a href="#services">Social Media Kit</a></li>
+        <li><a href="#services">Motion Graphic</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Studio</h4>
+      <ul>
+        <li><a href="#">Tentang Kami</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#testimonials">Testimoni</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Karir</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Kontak</h4>
+      <ul>
+        <li><a href="#">WhatsApp</a></li>
+        <li><a href="#">Email</a></li>
+        <li><a href="#">Instagram</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Order Sekarang</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">© 2025 Nexa Studio. Seluruh hak cipta dilindungi.</div>
+    <div class="footer-love">Dibuat dengan <span>♥</span> di Indonesia</div>
+  </div>
+</footer>
+
+<!-- Scripts -->
+<script src="script.js"></script>
+
+</body>
+</html>

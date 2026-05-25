@@ -1,0 +1,11 @@
+{
+  "build": {
+    "publish": "."
+  },
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
